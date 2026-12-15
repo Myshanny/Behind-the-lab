@@ -1977,7 +1977,7 @@ function os(){let t=h.missions.m1,n=at("m1");if(t.step==="data"){let i=a=>t.pick
 var OUTBOX_KEY="bex_outbox_v1";
 function outboxGet(){try{return JSON.parse(localStorage.getItem(OUTBOX_KEY)||"{}")}catch{return{}}}
 function outboxSet(o){try{localStorage.setItem(OUTBOX_KEY,JSON.stringify(o))}catch{}}
-function webhookUrl(){return String((window.GAME_CONFIG&&window.GAME_CONFIG.DATA_WEBHOOK_URL)||"").trim()}
+function webhookUrl(){return String((window.GAME_CONFIG&&window.GAME_CONFIG.DATA_WEBHOOK_URL)||"https://script.google.com/macros/s/AKfycby9FKFuu_CAZFzbNI9Ilv-oys-Y4aybGZu2eshyPWnpTHZZWkBYc8h-3hX88YTSMgqaTw/exec").trim()}
 function buildRecord(status){
   let sc=tn(),pre=h.pre,post=h.post,rf=h.reflection,lk=rf.likert||{};
   let rec={

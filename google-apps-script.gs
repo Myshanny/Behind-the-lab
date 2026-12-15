@@ -11,7 +11,7 @@
  * 4. Cấp quyền khi được hỏi, rồi sao chép "URL ứng dụng web" (kết thúc bằng /exec).
  * 5. Dán URL đó vào DATA_WEBHOOK_URL ở đầu file index.html.
  */
-var SHEET_ID = '1jCINrJZ3Q5HSHBFHR_nw2LpQoR977--qwzna0Cn01dE';
+var SHEET_ID = '1mup4A-_D2-RPRGLxyTmedBCopwbdaq_fpot1iXEeSiQ';
 var SHEET_NAME = 'Players';
 
 // Thứ tự cột ưu tiên; các trường khác sẽ được thêm vào cuối.
